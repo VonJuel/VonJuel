@@ -6,8 +6,8 @@
 
 <div data-importer="image" align="left">
   <img data-importer="image" height="200" src="https://gifs.obs.ru-moscow-1.hc.sbercloud.ru/0e91f6955faf761fa50d192de667a512eb5cbcbc_500.webp"  />
-  <img data-importer="image" height="200" src="https://gifs.obs.ru-moscow-1.hc.sbercloud.ru/0e91f6955faf761fa50d192de667a512eb5cbcbc_500.webp"  />
-  <img data-importer="image" height="200" src="https://gifs.obs.ru-moscow-1.hc.sbercloud.ru/0e91f6955faf761fa50d192de667a512eb5cbcbc_500.webp"  />
+  <img data-importer="image" height="200" src="https://gifs.obs.ru-moscow-1.hc.sbercloud.ru/25641dde84ddc1ade45f878a10eeafc0baf335e4.gif"  />
+  <img data-importer="image" height="200" src="https://gifs.obs.ru-moscow-1.hc.sbercloud.ru/5729b82269d684bb610ced347b34f2531eff9b02.gif"  />
 </div>
 
 ###
