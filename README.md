@@ -25,7 +25,7 @@ and operating systems to network protocols and distributed services.
 
 - Working with Linux and Windows Server environments.
 - Exploring network engineering and infrastructure automation.
-- Building tools with Go and Python.
+- Building tools with Go Python and Typescript/Javascript.
 - Interested in open-source software and self-hosted services.
 - Learning something new every time a system breaks.
 
@@ -44,6 +44,8 @@ than simply knowing how to configure it.
 
 ![Go](https://img.shields.io/badge/Go-181717?style=for-the-badge&logo=go&logoColor=00ADD8)
 ![Python](https://img.shields.io/badge/Python-181717?style=for-the-badge&logo=python&logoColor=3776AB)
+![JavaScript](https://img.shields.io/badge/JavaScript-181717?style=for-the-badge&logo=JavaScript&logoColor=FFA500)
+![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=for-the-badge&logo=TypeScript&logoColor=00ADD8)
 ![Bash](https://img.shields.io/badge/Bash-181717?style=for-the-badge&logo=gnubash&logoColor=white)
 
 **Automation & CI/CD**
@@ -74,6 +76,7 @@ vonjuel:
   languages:
     - Go
     - Python
+    - Typescript/JavaScript
 
   currently_exploring:
     - TCP/IP and routing
