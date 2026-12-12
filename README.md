@@ -1,67 +1,44 @@
-<div align="center">
-
-  <div align="center">
-
-  ![Visitor Count](https://profile-counter.glitch.me/VonJuel/count.svg)
-  
-  # Hello There! I'm VonJuel ✋
-  
-  *Code wizardry from the kaleidoscopic depths*
-  
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
 </div>
 
+###
 
-
-
----
-<details>
-  <summary><b>Tech Stack</b></summary>
-  
-### ✨ Tech Stack
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-
-</details>
-<details>
-  <summary><b>Stats</b></summary>
-
-  <div align="center">
-  
-  ![Alt Text](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2t6aDk4a3c3aXBsanl6NzAxNGoyN2kzN3I5bXpubWFyMGtjc3ZoYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT8qB2HYA1vVSxooSY/giphy.gif)
-  
+<div data-importer="image" align="left">
+  <img data-importer="image" height="200" src="https://gifs.obs.ru-moscow-1.hc.sbercloud.ru/0e91f6955faf761fa50d192de667a512eb5cbcbc_500.webp"  />
+  <img data-importer="image" height="200" src="https://gifs.obs.ru-moscow-1.hc.sbercloud.ru/25641dde84ddc1ade45f878a10eeafc0baf335e4.gif"  />
+  <img data-importer="image" height="200" src="https://gifs.obs.ru-moscow-1.hc.sbercloud.ru/5729b82269d684bb610ced347b34f2531eff9b02.gif"  />
+  <img data-importer="image" height="200" src="https://gifs.obs.ru-moscow-1.hc.sbercloud.ru/15b854518f8410c9ae2e3f53538595497c7465a9.gif" />
 </div>
 
-
-
-<div align="center">
-
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=VonJuel&layout=compact&hide=html,css,innosetup&theme=radical)
-  
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VonJuel&show_icons=true&hide_title=true&count_private=true&theme=radical) 
-
-
-  
-  ![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=VonJuel&repo=forcenote&theme=radical) 
-  
-  ![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=VonJuel&repo=gitgiest&theme=radical)
-
-  ![trophy](https://github-profile-trophy.vercel.app/?username=VonJuel&theme=radical)
-  
-  ![graph](https://github-readme-activity-graph.vercel.app/graph?username=VonJuel&bg_color=0000000&color=2980b9&line=2980b9&point=27ae60&area_color=2980b9&area=true&hide_border=true)
+<div data-importer="techs" align="left">
+  <img src="https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white&style=for-the-badge" height="40" alt="jenkins logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=for-the-badge" height="40" alt="go logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/GitHub Actions-2088FF?logo=githubactions&logoColor=white&style=for-the-badge" height="40" alt="githubactions logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge" height="40" alt="postgresql logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white&style=for-the-badge" height="40" alt="sqlite logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Apache-D22128?logo=apache&logoColor=white&style=for-the-badge" height="40" alt="apache logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Apache Cassandra-1287B1?logo=apachecassandra&logoColor=white&style=for-the-badge" height="40" alt="apachecassandra logo"  />
 </div>
 
-  
-</details>
-  
+###
+
+<div data-importer="profile-views" align="center">
+  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=VonJuel.VonJuel&"  />
 </div>
 
-<div align="center">
+###
 
-![Alt Text](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGtydmd2eXdsaTZybDU0NmJoaDJob2JmbjU5MDVpc3dxaDExcTByaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GaynE6dZoVDkQ/giphy.gif)
-
-### 🧿 Connect with me
-  
-  Telegram: [@Zippytwr](https://t.me/GafurSH)  
-  
-  Website: *in dreams, coming soon…*
-  
+<div data-importer="image" align="center">
+  <img data-importer="image" height="200" src="https://gifs.obs.ru-moscow-1.hc.sbercloud.ru/15e01ede608801e3e62d8e03ef7098ccf315564c_500.webp"  />
 </div>
+
+###
